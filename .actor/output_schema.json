@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Super CSV Crawler output",
+  "description": "Rows parsed from the CSV files.",
+  "properties": {
+    "rows": {
+      "type": "string",
+      "title": "Rows",
+      "description": "Dataset with one item per CSV row. Keys are the CSV header or the provided field names.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
